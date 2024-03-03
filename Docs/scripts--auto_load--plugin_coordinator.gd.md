@@ -24,7 +24,7 @@ Inherits: **Node**
 ## Enumerations
 
 ## Constants
-• FILENAME = "plugins.json"
-• DEFAULT_ACTIVATED_PLUGINS = {"macroboard": true, "spotify_panel": false}
-• conf_lib = \<Object\>
+• FILENAME = "plugins.json"  
+• DEFAULT_ACTIVATED_PLUGINS = {"macroboard": true, "spotify_panel": false}  
+• conf_lib = \<Object\>  
 

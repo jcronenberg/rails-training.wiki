@@ -25,9 +25,9 @@ A board that contains [ShellButton](ShellButton)s which can execute all kind of 
 ## Enumerations
 
 ## Constants
-• PLUGIN_NAME = "macroboard"
-• BUTTON_GAP = 10
-• DEFAULT_CONFIG = {"Size": {"X": 8, "Y": 5}, "Square buttons": true}
+• PLUGIN_NAME = "macroboard"  
+• BUTTON_GAP = 10  
+• DEFAULT_CONFIG = {"Size": {"X": 8, "Y": 5}, "Square buttons": true}  
 
 ## Property Descriptions
 ### • **Vector2** button_min_size

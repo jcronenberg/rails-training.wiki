@@ -64,12 +64,12 @@ Inherits: **Control**
 ## Enumerations
 
 ## Constants
-• PLUGIN_NAME = "spotify_panel"
-• conf_lib = \<Object\>
-• DOWNLOADER = \<Object\>
-• repeat_modes = ["off", "context", "track"]
-• redirect_uri = "http://localhost:8888/callback"
-• scope = "user-modify-playback-state user-read-playback-state user-read-currently-playing"
-• base_api_url = "https://api.spotify.com/v1"
-• DEFAULT_CONFIG = {"Refresh Interval": 5.0}
+• PLUGIN_NAME = "spotify_panel"  
+• conf_lib = \<Object\>  
+• DOWNLOADER = \<Object\>  
+• repeat_modes = ["off", "context", "track"]  
+• redirect_uri = "http://localhost:8888/callback"  
+• scope = "user-modify-playback-state user-read-playback-state user-read-currently-playing"  
+• base_api_url = "https://api.spotify.com/v1"  
+• DEFAULT_CONFIG = {"Refresh Interval": 5.0}  
 

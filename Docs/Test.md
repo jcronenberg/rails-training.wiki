@@ -28,7 +28,7 @@ The description of a signal.
 • RIGHT = 3  
 
 ## Constants
-• GRAVITY = 9.8
+• GRAVITY = 9.8  
 
 ## Property Descriptions
 ### • **Variant** v1

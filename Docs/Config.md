@@ -14,5 +14,5 @@ Inherits: **Resource**
 ## Enumerations
 
 ## Constants
-• conf_lib = \<Object\>
+• conf_lib = \<Object\>  
 

@@ -13,6 +13,6 @@ Inherits: **Panel**
 ## Enumerations
 
 ## Constants
-• TWEEN_SPEED = 0.5
-• MAX_MENU_MARGIN = 400
+• TWEEN_SPEED = 0.5  
+• MAX_MENU_MARGIN = 400  
 

@@ -35,6 +35,6 @@ Inherits: **Control**
 ## Enumerations
 
 ## Constants
-• PLUGIN_NAME = "touch"
-• DEFAULT_CONFIG = {"Default Device": ""}
+• PLUGIN_NAME = "touch"  
+• DEFAULT_CONFIG = {"Default Device": ""}  
 

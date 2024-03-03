@@ -25,5 +25,5 @@ var config2: int
 ## Enumerations
 
 ## Constants
-• _lifted_cooldown = 0.4
+• _lifted_cooldown = 0.4  
 
