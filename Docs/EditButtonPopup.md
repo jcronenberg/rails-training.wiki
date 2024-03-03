@@ -1,3 +1,3 @@
 # EditButtonPopup
 ## Description
-Popup for creating or editing buttons in [Macroboard](../Macroboard).
+Popup for creating or editing buttons in [Macroboard](Macroboard).

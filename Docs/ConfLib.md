@@ -1,3 +1,3 @@
 # ConfLib
 ## Description
-Helper class for [Config](../Config) and custom configs
+Helper class for [Config](Config) and custom configs
