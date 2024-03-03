@@ -1,5 +1,5 @@
 # ScrollTextLabel
-##Description
+## Description
 A **Label** that scrolls text right to left if it clips parent size.
 
 This only works if the parent clips the text as it scrolls via changing it's position.  

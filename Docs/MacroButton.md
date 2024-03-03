@@ -1,5 +1,5 @@
 # MacroButton
-##Description
+## Description
 Base button for [Macroboard](../Macroboard).
 
 Overwrite the [save()](#save) method and define how your button behaves when the *Button.pressed* signal is executed.  
