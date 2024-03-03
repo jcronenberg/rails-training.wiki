@@ -1,4 +1,5 @@
 # MacroButton
+Inherits: **Button**  
 ## Description
 Base button for [Macroboard](Macroboard).
 
@@ -13,3 +14,18 @@ Your button should have
 var config1: bool
 var config2: int
 ```
+
+## Properties
+* **Variant** __global_signals_  default: \<unknown\>
+* **float** __lift_timer_  default: 0.0
+* **Variant** __lifted_  default: false
+
+## Methods
+* **Dictionary** [save](#-Dictionary-save)()
+## Enumerations
+
+## Constants
+• _lifted_cooldown = 0.4
+
+## Property Descriptions
+
