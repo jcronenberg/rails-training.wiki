@@ -2,9 +2,9 @@
 Inherits: **Node**  
 ## Description
 ## Properties
-* **Node** _ArgumentParser_  default: \<unknown\>
-* **String** _conf_dir_  default: \<unknown\>
-* **Variant** _config_
+* **Node** *ArgumentParser*  default: \<unknown\>
+* **String** *conf_dir*  default: \<unknown\>
+* **Variant** *config*
 
 ## Methods
 * **void** [change_config](#-void-change_config)(new_data: Variant)

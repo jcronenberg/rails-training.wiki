@@ -16,9 +16,9 @@ var config2: int
 ```
 
 ## Properties
-* **Variant** __global_signals_  default: \<unknown\>
-* **float** __lift_timer_  default: 0.0
-* **Variant** __lifted_  default: false
+* **Variant** *_global_signals*  default: \<unknown\>
+* **float** *_lift_timer*  default: 0.0
+* **Variant** *_lifted*  default: false
 
 ## Methods
 * **Dictionary** [save](#-Dictionary-save)()

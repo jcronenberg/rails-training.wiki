@@ -2,11 +2,11 @@
 Inherits: **Control**  
 ## Description
 ## Properties
-* **int** _client_index_  default: 0
-* **Dictionary** _edit_scenes_  default: \<unknown\>
-* **String** _initial_name_  default: ""
-* **Node** _plugin_coordinator_  default: \<unknown\>
-* **Variant** _ssh_controller_  default: \<unknown\>
+* **int** *client_index*  default: 0
+* **Dictionary** *edit_scenes*  default: \<unknown\>
+* **String** *initial_name*  default: ""
+* **Node** *plugin_coordinator*  default: \<unknown\>
+* **Variant** *ssh_controller*  default: \<unknown\>
 
 ## Methods
 * **void** [edit_ssh_client](#-void-edit_ssh_client)(index: int)

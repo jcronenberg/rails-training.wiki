@@ -2,10 +2,10 @@
 Inherits: **Node**  
 ## Description
 ## Properties
-* **Variant** _activated_plugins_
-* **String** _conf_dir_  default: \<unknown\>
-* **Dictionary** _plugin_configs_
-* **Dictionary** _plugin_loaders_
+* **Variant** *activated_plugins*
+* **String** *conf_dir*  default: \<unknown\>
+* **Dictionary** *plugin_configs*
+* **Dictionary** *plugin_loaders*
 
 ## Methods
 * **void** [change_activated_plugins](#-void-change_activated_plugins)(new_data: Variant)

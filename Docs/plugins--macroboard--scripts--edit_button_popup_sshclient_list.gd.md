@@ -2,7 +2,7 @@
 Inherits: **ItemList**  
 ## Description
 ## Properties
-* **int** _selected_item_  default: -1
+* **int** *selected_item*  default: -1
 
 ## Methods
 * **void** [custom_select](#-void-custom_select)(index: int)

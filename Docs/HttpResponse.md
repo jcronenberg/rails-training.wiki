@@ -2,10 +2,10 @@
 Inherits: **RefCounted**  
 ## Description
 ## Properties
-* **StreamPeer** _client_
-* **Array** _cookies_  default: \<unknown\>
-* **Dictionary** _headers_  default: \<unknown\>
-* **String** _server_identifier_  default: "GodotTPD"
+* **StreamPeer** *client*
+* **Array** *cookies*  default: \<unknown\>
+* **Dictionary** *headers*  default: \<unknown\>
+* **String** *server_identifier*  default: "GodotTPD"
 
 ## Methods
 * **void** [header_set](#-void-header_set)(field: StringName, value: Variant)

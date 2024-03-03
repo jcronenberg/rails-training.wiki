@@ -2,14 +2,14 @@
 Inherits: [MacroButton](MacroButton)  
 ## Description
 ## Properties
-* **String** _app_name_
-* **String** _command_
-* **Variant** _config_loader_  default: \<unknown\>
-* **String** _icon_path_
-* **Node** _plugin_coordinator_  default: \<unknown\>
-* **bool** _show_app_name_  default: false
-* **String** _ssh_client_  default: ""
-* **Variant** _ssh_controller_
+* **String** *app_name*
+* **String** *command*
+* **Variant** *config_loader*  default: \<unknown\>
+* **String** *icon_path*
+* **Node** *plugin_coordinator*  default: \<unknown\>
+* **bool** *show_app_name*  default: false
+* **String** *ssh_client*  default: ""
+* **Variant** *ssh_controller*
 
 ## Methods
 * **void** [apply_change](#-void-apply_change)()

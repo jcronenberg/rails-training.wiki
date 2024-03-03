@@ -2,7 +2,7 @@
 Inherits: **Node**  
 ## Description
 ## Properties
-* **Dictionary** _arguments_
+* **Dictionary** *arguments*
 
 ## Methods
 * **Variant** [get_arg](#-Variant-get_arg)(key: String)

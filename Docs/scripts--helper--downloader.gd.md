@@ -2,8 +2,8 @@
 Inherits: **RefCounted**  
 ## Description
 ## Properties
-* **Variant** __headers_  default: \<unknown\>
-* **bool** __is_downloading_  default: false
+* **Variant** *_headers*  default: \<unknown\>
+* **bool** *_is_downloading*  default: false
 
 ## Methods
 * **void** [download](#-void-download)(url: String, file_path: String)

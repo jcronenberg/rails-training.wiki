@@ -2,7 +2,7 @@
 Inherits: **Node**  
 ## Description
 ## Properties
-* **Variant** _config_loader_  default: \<unknown\>
+* **Variant** *config_loader*  default: \<unknown\>
 
 ## Methods
 * **void** [apply_settings](#-void-apply_settings)(config_data: Variant)

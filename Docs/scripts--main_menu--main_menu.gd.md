@@ -2,13 +2,13 @@
 Inherits: **Control**  
 ## Description
 ## Properties
-* **Variant** _config_loader_  default: \<unknown\>
-* **Variant** _edit_mode_button_
-* **bool** _main_menu_constructed_  default: false
-* **Variant** _plugin_coordinator_  default: \<unknown\>
-* **Variant** _plugin_settings_submenu_
-* **Variant** _plugins_submenu_
-* **Variant** _settings_submenu_
+* **Variant** *config_loader*  default: \<unknown\>
+* **Variant** *edit_mode_button*
+* **bool** *main_menu_constructed*  default: false
+* **Variant** *plugin_coordinator*  default: \<unknown\>
+* **Variant** *plugin_settings_submenu*
+* **Variant** *plugins_submenu*
+* **Variant** *settings_submenu*
 
 ## Methods
 * **void** [add_custom_button](#-void-add_custom_button)(button_scene: Variant)

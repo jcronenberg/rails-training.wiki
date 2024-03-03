@@ -2,5 +2,5 @@
 Inherits: **Button**  
 ## Description
 ## Properties
-* **Node** _menu_  default: \<unknown\>
+* **Node** *menu*  default: \<unknown\>
 

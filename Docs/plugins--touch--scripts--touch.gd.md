@@ -2,22 +2,22 @@
 Inherits: **Control**  
 ## Description
 ## Properties
-* **Vector2** _current_screen_size_
-* **int** _device_max_abs_x_  default: 0
-* **int** _device_max_abs_y_  default: 0
-* **Variant** _device_options_  default: \<unknown\>
-* **float** _divide_x_by_  default: 0.0
-* **float** _divide_y_by_  default: 0.0
-* **Variant** _event_lmb_  default: \<unknown\>
-* **Variant** _grab_check_button_  default: \<unknown\>
-* **Variant** _grab_touch_devices_script_
-* **bool** _in_focus_  default: true
-* **Node** _plugin_coordinator_  default: \<unknown\>
-* **Variant** _reconnect_button_  default: \<unknown\>
-* **Vector2** _window_area_max_  default: Vector2(0, 0)
-* **Vector2** _window_area_min_  default: Vector2(0, 0)
-* **bool** _x_changed_  default: false
-* **bool** _y_changed_  default: false
+* **Vector2** *current_screen_size*
+* **int** *device_max_abs_x*  default: 0
+* **int** *device_max_abs_y*  default: 0
+* **Variant** *device_options*  default: \<unknown\>
+* **float** *divide_x_by*  default: 0.0
+* **float** *divide_y_by*  default: 0.0
+* **Variant** *event_lmb*  default: \<unknown\>
+* **Variant** *grab_check_button*  default: \<unknown\>
+* **Variant** *grab_touch_devices_script*
+* **bool** *in_focus*  default: true
+* **Node** *plugin_coordinator*  default: \<unknown\>
+* **Variant** *reconnect_button*  default: \<unknown\>
+* **Vector2** *window_area_max*  default: Vector2(0, 0)
+* **Vector2** *window_area_min*  default: Vector2(0, 0)
+* **bool** *x_changed*  default: false
+* **bool** *y_changed*  default: false
 
 ## Methods
 * **void** [calculate_divide_by](#-void-calculate_divide_by)()

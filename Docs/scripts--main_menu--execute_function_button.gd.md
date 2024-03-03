@@ -2,8 +2,8 @@
 Inherits: **Button**  
 ## Description
 ## Properties
-* **String** _function_
-* **Variant** _function_node_path_
+* **String** *function*
+* **Variant** *function_node_path*
 
 ## Methods
 * **void** [init](#-void-init)(ini_name: Variant, ini_function_node_path: Variant, ini_function: Variant)

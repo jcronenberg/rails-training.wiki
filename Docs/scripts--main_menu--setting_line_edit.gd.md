@@ -2,9 +2,9 @@
 Inherits: **Control**  
 ## Description
 ## Properties
-* **Variant** _key_node_
-* **int** _type_
-* **Variant** _value_node_
+* **Variant** *key_node*
+* **int** *type*
+* **Variant** *value_node*
 
 ## Methods
 * **void** [init](#-void-init)(ini_key: Variant, ini_value: Variant)

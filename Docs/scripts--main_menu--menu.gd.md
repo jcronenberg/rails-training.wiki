@@ -2,7 +2,7 @@
 Inherits: **Panel**  
 ## Description
 ## Properties
-* **Resource** _setting_button_  default: \<unknown\>
+* **Resource** *setting_button*  default: \<unknown\>
 
 ## Methods
 * **void** [hide_menu](#-void-hide_menu)()

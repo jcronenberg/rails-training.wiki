@@ -2,15 +2,15 @@
 Inherits: **Node**  
 ## Description
 ## Properties
-* **Variant** _client_config_  default: \<unknown\>
-* **Array** _client_list_  default: \<unknown\>
-* **Variant** _conf_dir_  default: \<unknown\>
-* **Resource** _config_window_  default: \<unknown\>
-* **Variant** _config_window_scene_  default: null
-* **Resource** _execute_function_button_  default: \<unknown\>
-* **Variant** _main_menu_button_  default: null
-* **Node** _plugin_coordinator_  default: \<unknown\>
-* **Array** _thread_pool_
+* **Variant** *client_config*  default: \<unknown\>
+* **Array** *client_list*  default: \<unknown\>
+* **Variant** *conf_dir*  default: \<unknown\>
+* **Resource** *config_window*  default: \<unknown\>
+* **Variant** *config_window_scene*  default: null
+* **Resource** *execute_function_button*  default: \<unknown\>
+* **Variant** *main_menu_button*  default: null
+* **Node** *plugin_coordinator*  default: \<unknown\>
+* **Array** *thread_pool*
 
 ## Methods
 * **void** [add_client](#-void-add_client)(client_dict: Dictionary)

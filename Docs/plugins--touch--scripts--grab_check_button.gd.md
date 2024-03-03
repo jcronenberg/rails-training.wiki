@@ -2,5 +2,5 @@
 Inherits: **CheckButton**  
 ## Description
 ## Properties
-* **Variant** _handler_  default: \<unknown\>
+* **Variant** *handler*  default: \<unknown\>
 

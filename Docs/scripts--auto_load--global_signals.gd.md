@@ -2,7 +2,7 @@
 Inherits: **Node**  
 ## Description
 ## Properties
-* **bool** _edit_state_  default: false
+* **bool** *edit_state*  default: false
 
 ## Methods
 * **void** [emit_activated_plugins_changed](#-void-emit_activated_plugins_changed)()

@@ -2,8 +2,8 @@
 Inherits: **OptionButton**  
 ## Description
 ## Properties
-* **Array** _device_list_
-* **Variant** _handler_  default: \<unknown\>
+* **Array** *device_list*
+* **Variant** *handler*  default: \<unknown\>
 
 ## Methods
 * **void** [get_items](#-void-get_items)()

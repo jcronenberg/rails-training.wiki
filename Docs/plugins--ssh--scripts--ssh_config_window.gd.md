@@ -2,10 +2,10 @@
 Inherits: **Window**  
 ## Description
 ## Properties
-* **Variant** _client_config_stage_  default: \<unknown\>
-* **Variant** _client_list_stage_  default: \<unknown\>
-* **Node** _plugin_coordinator_  default: \<unknown\>
-* **Variant** _ssh_controller_  default: \<unknown\>
+* **Variant** *client_config_stage*  default: \<unknown\>
+* **Variant** *client_list_stage*  default: \<unknown\>
+* **Node** *plugin_coordinator*  default: \<unknown\>
+* **Variant** *ssh_controller*  default: \<unknown\>
 
 ## Methods
 * **void** [edit_client](#-void-edit_client)(index: int)

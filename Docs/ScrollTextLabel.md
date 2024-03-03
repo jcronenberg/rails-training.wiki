@@ -8,8 +8,8 @@ WARNING! It doesn't work if the text clips via [member Label.clip_text] and [mem
 Use [ScrollTextLabel.set_new_text()](ScrollTextLabel#set_new_text) to modify the text. Modifying the text directly will break position and size.
 
 ## Properties
-* **String** __original_text_
-* **Variant** __tween_
+* **String** *_original_text*
+* **Variant** *_tween*
 * **float** [cooldown](#-float-cooldown)  default: 0.0
 * **float** [scroll_speed](#-float-scroll_speed)  default: 5.0
 * **String** [separator_string](#-String-separator_string)  default: ""
