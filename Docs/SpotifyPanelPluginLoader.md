@@ -1,0 +1,2 @@
+# SpotifyPanelPluginLoader
+##Description
