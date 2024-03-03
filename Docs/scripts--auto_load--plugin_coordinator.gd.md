@@ -28,5 +28,3 @@ Inherits: **Node**
 • DEFAULT_ACTIVATED_PLUGINS = {"macroboard": true, "spotify_panel": false}
 • conf_lib = \<Object\>
 
-## Property Descriptions
-

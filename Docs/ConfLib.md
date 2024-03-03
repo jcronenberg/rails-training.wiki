@@ -8,5 +8,3 @@ Helper class for [Config](Config) and custom configs
 * **Array** [list_files_in_dir](#-Array-list_files_in_dir)(path: String)
 * **Dictionary** [load_config](#-Dictionary-load_config)(path: Variant)
 * **bool** [save_config](#-bool-save_config)(path: String, new_data: Variant)
-## Property Descriptions
-

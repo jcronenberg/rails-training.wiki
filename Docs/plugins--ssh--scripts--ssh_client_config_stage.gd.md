@@ -13,5 +13,3 @@ Inherits: **Control**
 * **bool** [ensure_unique_name](#-bool-ensure_unique_name)()
 * **void** [reset_prompt](#-void-reset_prompt)()
 * **void** [save](#-void-save)()
-## Property Descriptions
-

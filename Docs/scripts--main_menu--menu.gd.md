@@ -16,5 +16,3 @@ Inherits: **Panel**
 • TWEEN_SPEED = 0.5
 • MAX_MENU_MARGIN = 400
 
-## Property Descriptions
-

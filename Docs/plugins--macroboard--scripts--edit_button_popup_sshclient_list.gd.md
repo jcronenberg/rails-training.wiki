@@ -6,5 +6,3 @@ Inherits: **ItemList**
 
 ## Methods
 * **void** [custom_select](#-void-custom_select)(index: int)
-## Property Descriptions
-

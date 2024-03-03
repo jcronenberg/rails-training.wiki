@@ -27,5 +27,3 @@ var config2: int
 ## Constants
 • _lifted_cooldown = 0.4
 
-## Property Descriptions
-

@@ -30,5 +30,3 @@ Inherits: **Node**
 • PLUGIN_NAME = "ssh"
 • EMPTY_CLIENT = {"ip": "", "key_path": "", "name": "", "port": 22, "user": ""}
 
-## Property Descriptions
-

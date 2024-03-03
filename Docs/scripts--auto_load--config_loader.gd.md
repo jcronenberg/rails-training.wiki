@@ -18,5 +18,3 @@ Inherits: **Node**
 • DEFAULT_CONFIG = {"Debug": false, "Fullscreen": false, "Hide Mouse Cursor": false, "Transparent Background": false, "Window Size": {"Height": 800, "Width": 1280}}
 • conf_lib = \<Object\>
 
-## Property Descriptions
-

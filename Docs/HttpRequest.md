@@ -10,5 +10,3 @@ Inherits: **RefCounted**
 * **Dictionary** _query_
 * **RegExMatch** _query_match_
 
-## Property Descriptions
-

@@ -73,5 +73,3 @@ Inherits: **Control**
 • base_api_url = "https://api.spotify.com/v1"
 • DEFAULT_CONFIG = {"Refresh Interval": 5.0}
 
-## Property Descriptions
-

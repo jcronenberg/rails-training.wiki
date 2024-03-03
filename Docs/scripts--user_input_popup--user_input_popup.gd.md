@@ -13,5 +13,3 @@ Inherits: **Window**
 ### • canceled()
 
 
-## Property Descriptions
-

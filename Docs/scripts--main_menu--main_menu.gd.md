@@ -16,5 +16,3 @@ Inherits: **Control**
 * **void** [construct_main_menu](#-void-construct_main_menu)()
 * **void** [edit_plugin_settings](#-void-edit_plugin_settings)()
 * **void** [edit_settings](#-void-edit_settings)()
-## Property Descriptions
-

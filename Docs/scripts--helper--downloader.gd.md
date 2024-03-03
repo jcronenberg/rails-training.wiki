@@ -15,5 +15,3 @@ Inherits: **RefCounted**
 ### • download_progressed()
 
 
-## Property Descriptions
-

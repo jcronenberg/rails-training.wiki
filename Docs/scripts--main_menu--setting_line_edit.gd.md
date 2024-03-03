@@ -10,5 +10,3 @@ Inherits: **Control**
 * **void** [init](#-void-init)(ini_key: Variant, ini_value: Variant)
 * **Variant** [return_key](#-Variant-return_key)()
 * **Variant** [return_value](#-Variant-return_value)()
-## Property Descriptions
-

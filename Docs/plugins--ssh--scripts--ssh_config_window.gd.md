@@ -11,5 +11,3 @@ Inherits: **Window**
 * **void** [edit_client](#-void-edit_client)(index: int)
 * **void** [populate_list](#-void-populate_list)()
 * **void** [show_list](#-void-show_list)()
-## Property Descriptions
-

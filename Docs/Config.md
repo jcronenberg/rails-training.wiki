@@ -16,5 +16,3 @@ Inherits: **Resource**
 ## Constants
 • conf_lib = \<Object\>
 
-## Property Descriptions
-

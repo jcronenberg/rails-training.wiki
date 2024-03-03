@@ -8,5 +8,3 @@ Inherits: **OptionButton**
 ## Methods
 * **void** [get_items](#-void-get_items)()
 * **void** [set_default_device](#-void-set_default_device)(default_device: Variant)
-## Property Descriptions
-

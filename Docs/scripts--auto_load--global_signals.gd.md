@@ -27,5 +27,3 @@ Inherits: **Node**
 ### • plugin_configs_changed()
 
 
-## Property Descriptions
-

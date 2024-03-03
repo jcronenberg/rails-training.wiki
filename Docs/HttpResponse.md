@@ -13,5 +13,3 @@ Inherits: **RefCounted**
 * **void** [send](#-void-send)(status_code: int, data: String, content_type: Variant)
 * **void** [send_raw](#-void-send_raw)(status_code: int, data: PackedByteArray, content_type: String)
 * **void** [set_cookie](#-void-set_cookie)(name: String, value: String, options: Dictionary)
-## Property Descriptions
-

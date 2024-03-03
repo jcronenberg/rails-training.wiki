@@ -7,5 +7,3 @@ Inherits: **Node**
 ## Methods
 * **Variant** [get_arg](#-Variant-get_arg)(key: String)
 * **Dictionary** [parse_arguments](#-Dictionary-parse_arguments)()
-## Property Descriptions
-

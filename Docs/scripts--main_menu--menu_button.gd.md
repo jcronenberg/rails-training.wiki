@@ -4,5 +4,3 @@ Inherits: **Button**
 ## Properties
 * **Node** _menu_  default: \<unknown\>
 
-## Property Descriptions
-

@@ -7,5 +7,3 @@ Inherits: **Node**
 ## Methods
 * **void** [apply_settings](#-void-apply_settings)(config_data: Variant)
 * **void** [handle_config](#-void-handle_config)()
-## Property Descriptions
-

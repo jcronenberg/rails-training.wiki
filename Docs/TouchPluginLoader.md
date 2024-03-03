@@ -4,5 +4,3 @@ Inherits: [PluginLoader](PluginLoader)
 ## Methods
 * **void** [add_scene](#-void-add_scene)(resource: Variant)
 * **void** [plugin_unload](#-void-plugin_unload)()
-## Property Descriptions
-

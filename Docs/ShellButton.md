@@ -17,5 +17,3 @@ Inherits: [MacroButton](MacroButton)
 * **void** [set_image](#-void-set_image)()
 * **void** [show_name_with_icon](#-void-show_name_with_icon)()
 * **void** [show_only_icon](#-void-show_only_icon)()
-## Property Descriptions
-

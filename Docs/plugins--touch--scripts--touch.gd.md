@@ -38,5 +38,3 @@ Inherits: **Control**
 • PLUGIN_NAME = "touch"
 • DEFAULT_CONFIG = {"Default Device": ""}
 
-## Property Descriptions
-

@@ -11,5 +11,3 @@ Inherits: **Button**
 * **void** [init](#-void-init)(init_name: String, init_dict: Dictionary)
 * **String** [return_key](#-String-return_key)()
 * **void** [toggle_submenu](#-void-toggle_submenu)()
-## Property Descriptions
-

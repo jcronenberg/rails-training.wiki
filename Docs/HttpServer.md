@@ -15,5 +15,3 @@ Inherits: **Node**
 * **void** [register_router](#-void-register_router)(path: String, router: Variant)
 * **void** [start](#-void-start)()
 * **void** [stop](#-void-stop)()
-## Property Descriptions
-

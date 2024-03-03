@@ -7,5 +7,3 @@ Inherits: **Button**
 
 ## Methods
 * **void** [init](#-void-init)(ini_name: Variant, ini_function_node_path: Variant, ini_function: Variant)
-## Property Descriptions
-
