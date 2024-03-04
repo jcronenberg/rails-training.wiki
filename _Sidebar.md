@@ -1,53 +1,48 @@
-<ul>
-<li>[[Home|Home]]</li>
-<details><summary>Docs</summary>
-<ul>
-<li>[[ConfLib|ConfLib]]</li>
-<li>[[Config|Config]]</li>
-<li>[[DreamDeckConstants|DreamDeckConstants]]</li>
-<li>[[EditButtonPopup|EditButtonPopup]]</li>
-<li>[[HttpRequest|HttpRequest]]</li>
-<li>[[HttpResponse|HttpResponse]]</li>
-<li>[[HttpServer|HttpServer]]</li>
-<li>[[MacroButton|MacroButton]]</li>
-<li>[[Macroboard|Macroboard]]</li>
-<li>[[MacroboardPluginLoader|MacroboardPluginLoader]]</li>
-<li>[[NoButton|NoButton]]</li>
-<li>[[PluginLoader|PluginLoader]]</li>
-<li>[[SSHController|SSHController]]</li>
-<li>[[SSHPluginLoader|SSHPluginLoader]]</li>
-<li>[[ScrollTextLabel|ScrollTextLabel]]</li>
-<li>[[ShellButton|ShellButton]]</li>
-<li>[[SpotifyPanelPluginLoader|SpotifyPanelPluginLoader]]</li>
-<li>[[Test.Inner|Test.Inner]]</li>
-<li>[[Test.InnerEmpty|Test.InnerEmpty]]</li>
-<li>[[Test|Test]]</li>
-<li>[[TouchPluginLoader|TouchPluginLoader]]</li>
-<li>[[plugins--macroboard--scripts--edit_button_popup_sshclient_list.gd|plugins--macroboard--scripts--edit_button_popup_sshclient_list.gd]]</li>
-<li>[[plugins--spotify_panel--scripts--spotify_panel.gd.DeviceSorter|plugins--spotify_panel--scripts--spotify_panel.gd.DeviceSorter]]</li>
-<li>[[plugins--spotify_panel--scripts--spotify_panel.gd|plugins--spotify_panel--scripts--spotify_panel.gd]]</li>
-<li>[[plugins--ssh--scripts--ssh_client_config_stage.gd|plugins--ssh--scripts--ssh_client_config_stage.gd]]</li>
-<li>[[plugins--ssh--scripts--ssh_config_window.gd|plugins--ssh--scripts--ssh_config_window.gd]]</li>
-<li>[[plugins--touch--scripts--device_options.gd|plugins--touch--scripts--device_options.gd]]</li>
-<li>[[plugins--touch--scripts--grab_check_button.gd|plugins--touch--scripts--grab_check_button.gd]]</li>
-<li>[[plugins--touch--scripts--reconnect_button.gd|plugins--touch--scripts--reconnect_button.gd]]</li>
-<li>[[plugins--touch--scripts--touch.gd|plugins--touch--scripts--touch.gd]]</li>
-<li>[[scripts--auto_load--argument_parser.gd|scripts--auto_load--argument_parser.gd]]</li>
-<li>[[scripts--auto_load--config_loader.gd|scripts--auto_load--config_loader.gd]]</li>
-<li>[[scripts--auto_load--global_signals.gd|scripts--auto_load--global_signals.gd]]</li>
-<li>[[scripts--auto_load--handle_config.gd|scripts--auto_load--handle_config.gd]]</li>
-<li>[[scripts--auto_load--plugin_coordinator.gd|scripts--auto_load--plugin_coordinator.gd]]</li>
-<li>[[scripts--helper--downloader.gd|scripts--helper--downloader.gd]]</li>
-<li>[[scripts--main--quit_button.gd|scripts--main--quit_button.gd]]</li>
-<li>[[scripts--main_menu--execute_function_button.gd|scripts--main_menu--execute_function_button.gd]]</li>
-<li>[[scripts--main_menu--exit_area_button.gd|scripts--main_menu--exit_area_button.gd]]</li>
-<li>[[scripts--main_menu--main_menu.gd|scripts--main_menu--main_menu.gd]]</li>
-<li>[[scripts--main_menu--menu.gd|scripts--main_menu--menu.gd]]</li>
-<li>[[scripts--main_menu--menu_button.gd|scripts--main_menu--menu_button.gd]]</li>
-<li>[[scripts--main_menu--setting_line_edit.gd|scripts--main_menu--setting_line_edit.gd]]</li>
-<li>[[scripts--main_menu--setting_toggle.gd|scripts--main_menu--setting_toggle.gd]]</li>
-<li>[[scripts--main_menu--submenu_button.gd|scripts--main_menu--submenu_button.gd]]</li>
-<li>[[scripts--user_input_popup--user_input_popup.gd|scripts--user_input_popup--user_input_popup.gd]]</li>
-</ul>
-</details>
-</ul>
+* [[Home|Home]]
+* Docs
+  * [[ConfLib|ConfLib]]
+  * [[Config|Config]]
+  * [[DreamDeckConstants|DreamDeckConstants]]
+  * [[EditButtonPopup|EditButtonPopup]]
+  * [[HttpRequest|HttpRequest]]
+  * [[HttpResponse|HttpResponse]]
+  * [[HttpServer|HttpServer]]
+  * [[MacroButton|MacroButton]]
+  * [[Macroboard|Macroboard]]
+  * [[MacroboardPluginLoader|MacroboardPluginLoader]]
+  * [[NoButton|NoButton]]
+  * [[PluginLoader|PluginLoader]]
+  * [[SSHController|SSHController]]
+  * [[SSHPluginLoader|SSHPluginLoader]]
+  * [[ScrollTextLabel|ScrollTextLabel]]
+  * [[ShellButton|ShellButton]]
+  * [[SpotifyPanelPluginLoader|SpotifyPanelPluginLoader]]
+  * [[Test.Inner|Test.Inner]]
+  * [[Test.InnerEmpty|Test.InnerEmpty]]
+  * [[Test|Test]]
+  * [[TouchPluginLoader|TouchPluginLoader]]
+  * [[plugins--macroboard--scripts--edit_button_popup_sshclient_list.gd|plugins--macroboard--scripts--edit_button_popup_sshclient_list.gd]]
+  * [[plugins--spotify_panel--scripts--spotify_panel.gd.DeviceSorter|plugins--spotify_panel--scripts--spotify_panel.gd.DeviceSorter]]
+  * [[plugins--spotify_panel--scripts--spotify_panel.gd|plugins--spotify_panel--scripts--spotify_panel.gd]]
+  * [[plugins--ssh--scripts--ssh_client_config_stage.gd|plugins--ssh--scripts--ssh_client_config_stage.gd]]
+  * [[plugins--ssh--scripts--ssh_config_window.gd|plugins--ssh--scripts--ssh_config_window.gd]]
+  * [[plugins--touch--scripts--device_options.gd|plugins--touch--scripts--device_options.gd]]
+  * [[plugins--touch--scripts--grab_check_button.gd|plugins--touch--scripts--grab_check_button.gd]]
+  * [[plugins--touch--scripts--reconnect_button.gd|plugins--touch--scripts--reconnect_button.gd]]
+  * [[plugins--touch--scripts--touch.gd|plugins--touch--scripts--touch.gd]]
+  * [[scripts--auto_load--argument_parser.gd|scripts--auto_load--argument_parser.gd]]
+  * [[scripts--auto_load--config_loader.gd|scripts--auto_load--config_loader.gd]]
+  * [[scripts--auto_load--global_signals.gd|scripts--auto_load--global_signals.gd]]
+  * [[scripts--auto_load--handle_config.gd|scripts--auto_load--handle_config.gd]]
+  * [[scripts--auto_load--plugin_coordinator.gd|scripts--auto_load--plugin_coordinator.gd]]
+  * [[scripts--helper--downloader.gd|scripts--helper--downloader.gd]]
+  * [[scripts--main--quit_button.gd|scripts--main--quit_button.gd]]
+  * [[scripts--main_menu--execute_function_button.gd|scripts--main_menu--execute_function_button.gd]]
+  * [[scripts--main_menu--exit_area_button.gd|scripts--main_menu--exit_area_button.gd]]
+  * [[scripts--main_menu--main_menu.gd|scripts--main_menu--main_menu.gd]]
+  * [[scripts--main_menu--menu.gd|scripts--main_menu--menu.gd]]
+  * [[scripts--main_menu--menu_button.gd|scripts--main_menu--menu_button.gd]]
+  * [[scripts--main_menu--setting_line_edit.gd|scripts--main_menu--setting_line_edit.gd]]
+  * [[scripts--main_menu--setting_toggle.gd|scripts--main_menu--setting_toggle.gd]]
+  * [[scripts--main_menu--submenu_button.gd|scripts--main_menu--submenu_button.gd]]
+  * [[scripts--user_input_popup--user_input_popup.gd|scripts--user_input_popup--user_input_popup.gd]]
